@@ -1,3 +1,11 @@
+# How to deploy a review app
+- create a PR on repo to create a review app
+- connect to scalingo to edit the environment variables list of the review app
+- duplicate environment variables from app `tchap-id-dev`
+- change the hostname to what the review app url is : 
+`KC_HOSTNAME=tchap-id-dev-pr175.osc-secnum-fr1.scalingo.io`
+- relaunch the review app to take the new environment variables list
+
 
 # Deploiement
 1. Creer un compte service pour Tchap Identite en Prod
