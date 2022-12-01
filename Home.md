@@ -3,7 +3,9 @@
 - connect to scalingo to edit the environment variables list of the review app
 - duplicate all environment variables from app `tchap-id-dev`
 - change the hostname to what the review app url is : 
-example : `KC_HOSTNAME=tchap-id-dev-pr175.osc-fr1.scalingo.io`
+  - example : `KC_HOSTNAME=tchap-id-dev-pr175.osc-fr1.scalingo.io`
+  - no reference to the `secnum` region
+- check that there is no `secnum` reference in environment variables
 - relaunch the review app to take the new environment variables list
 
 
