@@ -7,6 +7,8 @@
   - example : `KC_HOSTNAME=tchap-id-dev-pr175.osc-fr1.scalingo.io`
   - no reference to the `secnum` region should appear
 - relaunch the review app to take the new environment variables list
+  - to do so, restart the web container
+
 
 
 # Deploiement
