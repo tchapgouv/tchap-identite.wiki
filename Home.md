@@ -1,7 +1,6 @@
 # Create a release
 - release process uses the github action 
-  - https://github.com/tchapgouv/tchap-identite/blob/develop/.github/workflows/create-release.yml which is based on :
-    - https://github.com/anothrNick/github-tag-action#bumping
+  - https://github.com/tchapgouv/tchap-identite/blob/develop/.github/workflows/create-release.yml which is based on : https://github.com/anothrNick/github-tag-action#bumping
 - create a commit in branch `main` with a comment **#patch**, **#minor** or **#major** depending on which semver number you want to increment
 - name that commit : bump **#patch**, **#minor** or **#major** version
 
