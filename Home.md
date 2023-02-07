@@ -1,3 +1,15 @@
+# Create a release
+- release process uses the github action 
+  - https://github.com/tchapgouv/tchap-identite/blob/develop/.github/workflows/create-release.yml which is based on :
+    - https://github.com/anothrNick/github-tag-action#bumping
+- create a commit in branch `main` with a comment **#patch**, **#minor** or **#major** depending on which semver number you want to increment
+- name that commit : bump **#patch**, **#minor** or **#major** version
+
+- a release will be built and provided here : https://github.com/tchapgouv/tchap-identite/releases with the artifacts
+  - for example[tchap-identite-1.0.2.jar](https://github.com/tchapgouv/tchap-identite/releases/download/1.0.2/tchap-identite-1.0.2.jar)
+
+
+
 # How to deploy a review app
 - create a PR on repo to create a review app
 - connect to scalingo to edit the environment variables list of the review app
