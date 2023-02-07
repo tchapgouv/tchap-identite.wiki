@@ -6,8 +6,7 @@
 - name that commit : bump **#patch**, **#minor** or **#major** version
 
 - a release will be built and provided here : https://github.com/tchapgouv/tchap-identite/releases with the artifacts
-  - for example[tchap-identite-1.0.2.jar](https://github.com/tchapgouv/tchap-identite/releases/download/1.0.2/tchap-identite-1.0.2.jar)
-
+  - for example : [tchap-identite-1.0.2.jar](https://github.com/tchapgouv/tchap-identite/releases/download/1.0.2/tchap-identite-1.0.2.jar)
 
 
 # How to deploy a review app
